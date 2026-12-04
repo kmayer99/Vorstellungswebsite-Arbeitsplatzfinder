@@ -8,7 +8,7 @@ Arbeitsplatzfinder - Stylesheet
 :root {
   --primary: #203973;      
   --secondary: #f9f9f9;    
-  --third: #cfdee7;        
+  --third: #203973;
   --accent: #d91b3e;       /* Rot (Timeline) */
   --black: #000000;
   --white: #fbf9f9;
@@ -19,7 +19,7 @@ Arbeitsplatzfinder - Stylesheet
  
   --container: 1140px;
 }
- 
+
 /* ---------- Reset ---------- */
 *,
 *::before,
@@ -630,4 +630,5 @@ img {
   .timeline__item:nth-child(even) .timeline__card::before {
     display: none;
   }
+
 }
